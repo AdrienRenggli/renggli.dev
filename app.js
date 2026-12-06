@@ -35,6 +35,13 @@ const sections = [
                 icon: 'fa-solid fa-paw',
                 color: 'rose',
             },
+            {
+                title: 'Portfolio',
+                subtitle: "Portfolio de photographe",
+                url: 'https://natacha.renggli.dev',
+                icon: 'fa-solid fa-camera',
+                color: 'rose',
+            },
         ],
     },
     {
